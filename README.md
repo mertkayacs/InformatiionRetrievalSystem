@@ -35,6 +35,10 @@
 
 Information Retrieval System is a small search engine for Turkish COVID-19 web content, written as coursework in 2021. It crawls pages, builds an inverted index with Turkish stemming and ranks matches for a query typed at the console. The whole program is three Python scripts plus the Zemberek library jar.
 
+<p align="center">
+  <a href="https://github.com/mertkayacs/InformatiionRetrievalSystem/graphs/contributors"><img src="https://contrib.rocks/image?repo=mertkayacs/InformatiionRetrievalSystem" alt="Avatars of the people who contributed to Information Retrieval System"></a>
+</p>
+
 ---
 
 ## Why Information Retrieval System

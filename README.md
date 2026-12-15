@@ -41,6 +41,14 @@ Information Retrieval System is a small search engine for Turkish COVID-19 web c
 
 ---
 
+## Sponsors
+
+Want to support us? For sponsorship inquiries: **[founders@eschatialabs.com](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20InformatiionRetrievalSystem)**
+
+We need your support to share this work with the world.
+
+<a href="mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20InformatiionRetrievalSystem"><img src="https://raw.githubusercontent.com/EschatiaLabs/.github/main/assets/sponsor/your-logo-en.svg" alt="Your logo here" width="240" height="80"></a>
+
 ## Why Information Retrieval System
 
 The three stages mirror the classic information retrieval pipeline.
@@ -154,3 +162,7 @@ If Information Retrieval System is useful to you, a ⭐ helps other people find 
 Photos behind the screenshots are credited in [docs/assets/readme/CREDITS.md](docs/assets/readme/CREDITS.md).
 
 [![views](https://hits.sh/github.com/mertkayacs/InformatiionRetrievalSystem.svg?view=today-total&style=flat-square&label=views&color=2E4A7D&labelColor=1E2A38)](https://github.com/mertkayacs/InformatiionRetrievalSystem)
+
+---
+
+<sub>Like this project? [Become a sponsor](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20InformatiionRetrievalSystem) and see your company or product here.</sub>
